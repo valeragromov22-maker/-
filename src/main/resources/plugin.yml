@@ -1,0 +1,12 @@
+name: LoomHammer
+version: ${project.version}
+main: ru.loomhammer.LoomHammer
+api-version: "1.20"
+softdepend: [WorldGuard]
+permissions:
+  loomhammer.use:
+    description: Позволяет садиться на конструкцию и стрелять
+    default: true
+  loomhammer.bypass:
+    description: Обход защиты регионов
+    default: op
